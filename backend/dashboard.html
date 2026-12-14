@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PPDB Admin - Dashboard</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/admin-lte@3.2/dist/css/adminlte.min.css" />
+  <link rel="stylesheet" href="../css/custom.css" />
+</head>
+<body class="hold-transition sidebar-mini layout-fixed" data-page="dashboard">
+<div class="wrapper">
+
+  <!-- Navbar -->
+  <nav class="main-header navbar navbar-expand navbar-light px-3">
+    <ul class="navbar-nav align-items-center">
+      <li class="nav-item">
+        <a class="nav-link" data-widget="pushmenu" href=""><i class="fas fa-bars"></i></a>
+      </li>
+      <li class="nav-item">
+        <h4 class="font-weight-bold mb-0 ml-2">Dashboard</h4>
+      </li>
+    </ul>
+    <ul class="navbar-nav ml-auto align-items-center">
+      <li class="nav-item mr-2 text-muted small font-weight-bold">Panitia PPDB</li>
+      <li class="nav-item"><span class="avatar-circle"></span></li>
+    </ul>
+  </nav>
+
+  <!-- Sidebar -->
+  <aside class="main-sidebar elevation-0">
+    <a href="dashboard.html" class="brand-link">
+      <span class="brand-text">PPDB Admin</span>
+    </a>
+    <div class="sidebar px-3 pt-2">
+      <nav>
+        <ul class="nav nav-pills nav-sidebar flex-column">
+          <li class="nav-item"><a href="../backend/dashboard.html" class="nav-link active"><p>Dashboard</p></a></li>
+          <li class="nav-item"><a href="../backend/pendaftar.html" class="nav-link"><p>Data Pendaftar</p></a></li>
+          <li class="nav-item"><a href="../backend/jalur.html" class="nav-link"><p>Jalur & Kuota</p></a></li>
+          <li class="nav-item"><a href="../backend/pengumuman.html" class="nav-link"><p>Pengumuman</p></a></li>
+          <li class="nav-item mt-3"><a href="../login.html" class="nav-link text-muted"><p>Keluar</p></a></li>
+        </ul>
+      </nav>
+    </div>
+  </aside>
+
+  <!-- Content -->
+  <div class="content-wrapper px-3 py-2">
+    <div class="content-header">
+      <div class="container-fluid">
+        <small class="text-muted font-weight-bold">Admin &rsaquo; Dashboard</small>
+      </div>
+    </div>
+
+    <section class="content">
+      <div class="container-fluid">
+        <!-- 4 Kartu Statistik -->
+        <div class="row mb-4">
+          <div class="col-md-3 col-6 mb-3 mb-md-0">
+            <div class="stat-card">
+              <div class="stat-title">Total Pendaftar</div>
+              <div id="statTotal" class="stat-value text-primary">0</div>
+            </div>
+          </div>
+          <div class="col-md-3 col-6 mb-3 mb-md-0">
+            <div class="stat-card">
+              <div class="stat-title">Menunggu Verifikasi</div>
+              <div id="statMenunggu" class="stat-value" style="color: #9a6700;">0</div>
+            </div>
+          </div>
+          <div class="col-md-3 col-6">
+            <div class="stat-card">
+              <div class="stat-title">Diterima</div>
+              <div id="statDiterima" class="stat-value text-success">0</div>
+            </div>
+          </div>
+          <div class="col-md-3 col-6">
+            <div class="stat-card">
+              <div class="stat-title">Ditolak</div>
+              <div id="statDitolak" class="stat-value text-danger">0</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Grafik Batang Pendaftar per Jalur -->
+        <div class="card-figma p-4 mb-4">
+          <h6 class="font-weight-bold mb-3">Pendaftar per Jalur</h6>
+          <div style="height: 230px;">
+            <canvas id="chartJalur"></canvas>
+          </div>
+        </div>
+
+        <!-- Pendaftar Terbaru -->
+        <div class="card-figma p-4">
+          <h6 class="font-weight-bold mb-3">Pendaftar Terbaru</h6>
+          <div id="listPendaftarTerbaru"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/admin-lte@3.2/dist/js/adminlte.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1/dist/chart.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

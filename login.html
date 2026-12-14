@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PPDB Online - Masuk Akun</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/admin-lte@3.2/dist/css/adminlte.min.css" />
+  <link rel="stylesheet" href="../ppdb-backend/css/custom.css" />
+</head>
+<body class="login-page-bg" data-page="login">
+
+  <!-- Top Navbar Persis Desain -->
+  <header class="login-topbar d-flex justify-content-between align-items-center flex-wrap">
+    <div class="d-flex align-items-center">
+      <span class="avatar-circle mr-3"></span>
+      <div>
+        <div class="font-weight-bold text-dark" style="line-height: 1.1;">PPDB Online</div>
+        <small class="text-muted">SMA Negeri 1 Depok</small>
+      </div>
+      <span class="btn btn-light btn-sm rounded-pill ml-4 px-3 border text-muted">
+        <i class="fas fa-bars mr-1"></i> Daftar Menu
+      </span>
+    </div>
+
+    <div class="d-none d-md-block" style="width: 320px;">
+      <input type="text" class="form-control form-control-sm input-search-figma" placeholder="Cari nomor pendaftaran" />
+    </div>
+
+    <div>
+      <a href="./formulir.html" class="btn btn-figma-primary btn-sm mr-2">Dapatkan Akun</a>
+      <a href="./login.html" class="btn btn-figma-light btn-sm">Login</a>
+    </div>
+  </header>
+
+  <!-- Breadcrumb -->
+  <div class="container py-2">
+    <small class="text-primary font-weight-bold">SMA &rsaquo; Masuk Akun</small>
+  </div>
+
+  <!-- Main Content -->
+  <main class="container my-auto py-4">
+    <div class="row align-items-stretch">
+      <!-- Panel Kiri -->
+      <div class="col-lg-6 mb-4 mb-lg-0">
+        <div class="login-hero-box">
+          <h2 class="font-weight-bold text-dark">Halo, calon siswa baru!</h2>
+          <p class="text-muted">Masuk untuk melanjutkan pendaftaranmu.</p>
+          <div class="school-photo-placeholder">
+            FOTO SEKOLAH
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel Kanan: Form Masuk Akun -->
+      <div class="col-lg-6 d-flex align-items-center">
+        <div class="card-figma p-4 p-md-5 w-100">
+          <h3 class="font-weight-bold text-dark mb-1">Masuk Akun</h3>
+          <p class="text-muted small mb-4">Gunakan email atau NISN.</p>
+
+          <form id="formLogin">
+            <div class="form-group">
+              <label class="small font-weight-bold">Email / NISN</label>
+              <input type="text" id="loginUser" class="form-control form-control-figma" placeholder="Masukkan email atau NISN" required />
+            </div>
+            <div class="form-group mb-4">
+              <label class="small font-weight-bold">Kata sandi</label>
+              <input type="password" id="loginPass" class="form-control form-control-figma" placeholder="••••••••" required />
+            </div>
+
+            <button type="submit" class="btn btn-figma-primary btn-block py-2 mb-3">Masuk</button>
+          </form>
+
+          <div class="mb-3">
+            <a href="#" onclick="alert('Silakan menuju halaman Formulir Pendaftaran (Frontend).'); return false;" class="small text-primary font-weight-bold">
+              Belum punya akun? Daftar di sini
+            </a>
+          </div>
+
+          <a href="backend/dashboard.html" class="btn ...">
+            Masuk sebagai admin (demo)
+        </a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-light border-top py-3 px-4 mt-auto">
+    <div class="container">
+      <small class="text-muted">Butuh bantuan? Hubungi panitia PPDB: 0812-3456-7890</small>
+    </div>
+  </footer>
+
+  <script src="../ppdb-backend/backend/js/app.js"></script>
+</body>
+</html>
